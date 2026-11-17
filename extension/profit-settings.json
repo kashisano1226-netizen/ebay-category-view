@@ -1,0 +1,306 @@
+{
+  "_source": {
+    "name": "見込み利益の計算式.md",
+    "path": "副業/ebay 2nd account/引き継ぎ/見込み利益の計算式.md",
+    "formulaRevision": "2026-10-03",
+    "checkedAt": "2026-10-23",
+    "note": "2026-09月実績に基づく暫定値。送料は2026-10-23に SpeedPAK Economy 米国向けの重量別表を取り込み済み（係数1.145は暫定）。"
+  },
+  "exchangeYenPerUsd": 153,
+  "feeRate": 0.22,
+  "customsYen": 300,
+  "refundRate": 0.018,
+  "fuelSurcharge": {
+    "fedex": {
+      "percent": 51.75,
+      "asOf": "2026-10-24",
+      "source": "https://www.fedex.com/ja-jp/shipping/surcharges.html"
+    },
+    "dhl": {
+      "percent": 50,
+      "asOf": "2026-11-16",
+      "source": "https://mydhl.express.dhl/jp/ja/ship/surcharges.html#/fuel_surcharge"
+    }
+  },
+  "peakSurcharge": {
+    "fedex": 0,
+    "dhl": 0
+  },
+  "shipping": {
+    "fallbackYen": 4400,
+    "weightCoefficient": 1.145,
+    "divisor": 8000,
+    "weightBands": [
+      {
+        "maxKg": 0.1,
+        "yen": 1157
+      },
+      {
+        "maxKg": 0.2,
+        "yen": 1289
+      },
+      {
+        "maxKg": 0.3,
+        "yen": 1491
+      },
+      {
+        "maxKg": 0.4,
+        "yen": 1677
+      },
+      {
+        "maxKg": 0.5,
+        "yen": 1943
+      },
+      {
+        "maxKg": 0.6,
+        "yen": 2096
+      },
+      {
+        "maxKg": 0.7,
+        "yen": 2189
+      },
+      {
+        "maxKg": 0.8,
+        "yen": 2549
+      },
+      {
+        "maxKg": 0.9,
+        "yen": 2660
+      },
+      {
+        "maxKg": 1,
+        "yen": 2848
+      },
+      {
+        "maxKg": 1.1,
+        "yen": 2958
+      },
+      {
+        "maxKg": 1.2,
+        "yen": 3065
+      },
+      {
+        "maxKg": 1.3,
+        "yen": 3174
+      },
+      {
+        "maxKg": 1.4,
+        "yen": 3493
+      },
+      {
+        "maxKg": 1.5,
+        "yen": 3599
+      },
+      {
+        "maxKg": 1.6,
+        "yen": 3711
+      },
+      {
+        "maxKg": 1.7,
+        "yen": 3816
+      },
+      {
+        "maxKg": 1.8,
+        "yen": 3928
+      },
+      {
+        "maxKg": 1.9,
+        "yen": 4768
+      },
+      {
+        "maxKg": 2,
+        "yen": 4947
+      },
+      {
+        "maxKg": 2.5,
+        "yen": 5264
+      },
+      {
+        "maxKg": 3,
+        "yen": 5973
+      },
+      {
+        "maxKg": 3.5,
+        "yen": 6562
+      },
+      {
+        "maxKg": 4,
+        "yen": 7266
+      },
+      {
+        "maxKg": 4.5,
+        "yen": 8615
+      },
+      {
+        "maxKg": 5,
+        "yen": 11065
+      },
+      {
+        "maxKg": 5.5,
+        "yen": 11789
+      },
+      {
+        "maxKg": 6,
+        "yen": 12576
+      },
+      {
+        "maxKg": 6.5,
+        "yen": 13354
+      },
+      {
+        "maxKg": 7,
+        "yen": 14344
+      },
+      {
+        "maxKg": 7.5,
+        "yen": 15144
+      },
+      {
+        "maxKg": 8,
+        "yen": 15932
+      },
+      {
+        "maxKg": 8.5,
+        "yen": 16563
+      },
+      {
+        "maxKg": 9,
+        "yen": 17119
+      },
+      {
+        "maxKg": 9.5,
+        "yen": 18019
+      },
+      {
+        "maxKg": 10,
+        "yen": 18522
+      },
+      {
+        "maxKg": 10.5,
+        "yen": 19122
+      },
+      {
+        "maxKg": 11,
+        "yen": 19677
+      },
+      {
+        "maxKg": 11.5,
+        "yen": 20338
+      },
+      {
+        "maxKg": 12,
+        "yen": 20936
+      },
+      {
+        "maxKg": 12.5,
+        "yen": 21585
+      },
+      {
+        "maxKg": 13,
+        "yen": 22131
+      },
+      {
+        "maxKg": 13.5,
+        "yen": 22685
+      },
+      {
+        "maxKg": 14,
+        "yen": 23454
+      },
+      {
+        "maxKg": 14.5,
+        "yen": 23766
+      },
+      {
+        "maxKg": 15,
+        "yen": 24509
+      },
+      {
+        "maxKg": 15.5,
+        "yen": 25139
+      },
+      {
+        "maxKg": 16,
+        "yen": 26547
+      },
+      {
+        "maxKg": 16.5,
+        "yen": 27138
+      },
+      {
+        "maxKg": 17,
+        "yen": 27817
+      },
+      {
+        "maxKg": 17.5,
+        "yen": 28478
+      },
+      {
+        "maxKg": 18,
+        "yen": 29144
+      },
+      {
+        "maxKg": 18.5,
+        "yen": 29687
+      },
+      {
+        "maxKg": 19,
+        "yen": 30372
+      },
+      {
+        "maxKg": 19.5,
+        "yen": 31062
+      },
+      {
+        "maxKg": 20,
+        "yen": 32016
+      },
+      {
+        "maxKg": 20.5,
+        "yen": 32683
+      },
+      {
+        "maxKg": 21,
+        "yen": 33410
+      },
+      {
+        "maxKg": 21.5,
+        "yen": 34089
+      },
+      {
+        "maxKg": 22,
+        "yen": 34762
+      },
+      {
+        "maxKg": 22.5,
+        "yen": 35463
+      },
+      {
+        "maxKg": 23,
+        "yen": 36325
+      },
+      {
+        "maxKg": 23.5,
+        "yen": 36860
+      },
+      {
+        "maxKg": 24,
+        "yen": 37421
+      },
+      {
+        "maxKg": 24.5,
+        "yen": 38077
+      },
+      {
+        "maxKg": 25,
+        "yen": 38625
+      }
+    ],
+    "note": "SpeedPAK Economy 米国向け 重量別（税抜・サーチャージ別）に係数1.145を掛ける。重さは「請求重量」（実重量と容積重量の大きいほう）を入れる。重さ未入力のときは平均送料（fallbackYen）を使う。2026-10-23 取り込み。自動変換の表なので原本PDFと照合すること。"
+  },
+  "judgment": {
+    "excellentMinMargin": 0.15,
+    "excellentMinProfitYen": 1500,
+    "reviewMinMargin": 0.05
+  }
+}

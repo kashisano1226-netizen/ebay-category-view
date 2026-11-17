@@ -1,0 +1,5 @@
+proxy/.cache/
+proxy/data/
+*.log
+.env*
+

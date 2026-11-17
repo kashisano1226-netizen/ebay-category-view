@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "eBay Category View",
+  "version": "3.2.0",
+  "description": "eBayの商品ページで国内仕入れ検索、利益計算、在庫重複を確認します。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8790/*"
+  ],
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "sites.json",
+        "profit-settings.json",
+        "carrier-rates.json",
+        "ja-dictionary.json",
+        "official-sites.json"
+      ],
+      "matches": [
+        "https://www.ebay.com/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.ebay.com/itm/*"
+      ],
+      "js": [
+        "lib/research.js",
+        "lib/profit.js",
+        "lib/official.js",
+        "content-item.js"
+      ],
+      "css": [
+        "panel.css"
+      ]
+    },
+    {
+      "matches": [
+        "https://www.ebay.com/sch/*"
+      ],
+      "js": [
+        "content-search.js"
+      ],
+      "css": [
+        "panel.css"
+      ]
+    }
+  ]
+}

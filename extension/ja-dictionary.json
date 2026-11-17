@@ -1,0 +1,1010 @@
+{
+  "_note": "terms に {\"en\": \"小文字の英語\", \"ja\": \"日本語\", \"kind\": \"brand/product/color/size/limited\"} を追加してください。複数語の句も登録でき、長い句から優先して使われます。en の別表記は別の項目として追加してください。",
+  "terms": [
+    {
+      "en": "travelers factory",
+      "ja": "トラベラーズファクトリー",
+      "kind": "brand"
+    },
+    {
+      "en": "travelers company",
+      "ja": "トラベラーズカンパニー",
+      "kind": "brand"
+    },
+    {
+      "en": "travelers notebook",
+      "ja": "トラベラーズノート",
+      "kind": "brand"
+    },
+    {
+      "en": "traveler's notebook",
+      "ja": "トラベラーズノート",
+      "kind": "brand"
+    },
+    {
+      "en": "traveler notebook",
+      "ja": "トラベラーズノート",
+      "kind": "brand"
+    },
+    {
+      "en": "travelers",
+      "ja": "トラベラーズノート",
+      "kind": "brand"
+    },
+    {
+      "en": "traveler's",
+      "ja": "トラベラーズノート",
+      "kind": "brand"
+    },
+    {
+      "en": "midori",
+      "ja": "ミドリ",
+      "kind": "brand"
+    },
+    {
+      "en": "snow peak",
+      "ja": "スノーピーク",
+      "kind": "brand"
+    },
+    {
+      "en": "snowpeak",
+      "ja": "スノーピーク",
+      "kind": "brand"
+    },
+    {
+      "en": "logos",
+      "ja": "ロゴス",
+      "kind": "brand"
+    },
+    {
+      "en": "coleman",
+      "ja": "コールマン",
+      "kind": "brand"
+    },
+    {
+      "en": "captain stag",
+      "ja": "キャプテンスタッグ",
+      "kind": "brand"
+    },
+    {
+      "en": "ogawa",
+      "ja": "小川 キャンパル",
+      "kind": "brand"
+    },
+    {
+      "en": "campal",
+      "ja": "小川 キャンパル",
+      "kind": "brand"
+    },
+    {
+      "en": "dod",
+      "ja": "DOD",
+      "kind": "brand"
+    },
+    {
+      "en": "takara tomy",
+      "ja": "タカラトミー",
+      "kind": "brand"
+    },
+    {
+      "en": "beyblade x",
+      "ja": "ベイブレードX",
+      "kind": "brand"
+    },
+    {
+      "en": "starbucks",
+      "ja": "スターバックス",
+      "kind": "brand"
+    },
+    {
+      "en": "sanrio",
+      "ja": "サンリオ",
+      "kind": "brand"
+    },
+    {
+      "en": "nintendo",
+      "ja": "任天堂",
+      "kind": "brand"
+    },
+    {
+      "en": "sony",
+      "ja": "ソニー",
+      "kind": "brand"
+    },
+    {
+      "en": "brother",
+      "ja": "ブラザー",
+      "kind": "brand"
+    },
+    {
+      "en": "silver reed",
+      "ja": "シルバーリード",
+      "kind": "brand"
+    },
+    {
+      "en": "kawai",
+      "ja": "カワイ",
+      "kind": "brand"
+    },
+    {
+      "en": "autec",
+      "ja": "オーテック",
+      "kind": "brand"
+    },
+    {
+      "en": "pokemon",
+      "ja": "ポケモン",
+      "kind": "brand"
+    },
+    {
+      "en": "hello kitty",
+      "ja": "ハローキティ",
+      "kind": "brand"
+    },
+    {
+      "en": "kobe ink monogatari",
+      "ja": "神戸インク物語",
+      "kind": "brand"
+    },
+    {
+      "en": "kobe ink",
+      "ja": "神戸インク物語",
+      "kind": "brand"
+    },
+    {
+      "en": "starter kit",
+      "ja": "スターターキット",
+      "kind": "product"
+    },
+    {
+      "en": "refill",
+      "ja": "リフィル",
+      "kind": "product"
+    },
+    {
+      "en": "cotton zipper case",
+      "ja": "コットンジッパーケース",
+      "kind": "product"
+    },
+    {
+      "en": "zipper case",
+      "ja": "ジッパーケース",
+      "kind": "product"
+    },
+    {
+      "en": "pen holder",
+      "ja": "ペンホルダー",
+      "kind": "product"
+    },
+    {
+      "en": "notebook",
+      "ja": "ノート",
+      "kind": "product"
+    },
+    {
+      "en": "brass",
+      "ja": "真鍮",
+      "kind": "product"
+    },
+    {
+      "en": "fountain pen",
+      "ja": "万年筆",
+      "kind": "product"
+    },
+    {
+      "en": "ballpoint pen",
+      "ja": "ボールペン",
+      "kind": "product"
+    },
+    {
+      "en": "leather",
+      "ja": "革",
+      "kind": "product"
+    },
+    {
+      "en": "cover",
+      "ja": "カバー",
+      "kind": "product"
+    },
+    {
+      "en": "tumbler",
+      "ja": "タンブラー",
+      "kind": "product"
+    },
+    {
+      "en": "mug",
+      "ja": "マグ",
+      "kind": "product"
+    },
+    {
+      "en": "cup",
+      "ja": "カップ",
+      "kind": "product"
+    },
+    {
+      "en": "bottle",
+      "ja": "ボトル",
+      "kind": "product"
+    },
+    {
+      "en": "glass",
+      "ja": "グラス",
+      "kind": "product"
+    },
+    {
+      "en": "teapot",
+      "ja": "急須",
+      "kind": "product"
+    },
+    {
+      "en": "tea bowl",
+      "ja": "茶碗",
+      "kind": "product"
+    },
+    {
+      "en": "chawan",
+      "ja": "茶碗",
+      "kind": "product"
+    },
+    {
+      "en": "matcha",
+      "ja": "抹茶",
+      "kind": "product"
+    },
+    {
+      "en": "knife",
+      "ja": "ナイフ",
+      "kind": "product"
+    },
+    {
+      "en": "lantern",
+      "ja": "ランタン",
+      "kind": "product"
+    },
+    {
+      "en": "tent",
+      "ja": "テント",
+      "kind": "product"
+    },
+    {
+      "en": "chair",
+      "ja": "チェア",
+      "kind": "product"
+    },
+    {
+      "en": "table",
+      "ja": "テーブル",
+      "kind": "product"
+    },
+    {
+      "en": "reel",
+      "ja": "リール",
+      "kind": "product"
+    },
+    {
+      "en": "figure",
+      "ja": "フィギュア",
+      "kind": "product"
+    },
+    {
+      "en": "game",
+      "ja": "ゲーム",
+      "kind": "product"
+    },
+    {
+      "en": "cartridge",
+      "ja": "カセット",
+      "kind": "product"
+    },
+    {
+      "en": "launcher",
+      "ja": "ランチャー",
+      "kind": "product"
+    },
+    {
+      "en": "stadium",
+      "ja": "スタジアム",
+      "kind": "product"
+    },
+    {
+      "en": "booster",
+      "ja": "ブースター",
+      "kind": "product"
+    },
+    {
+      "en": "deck",
+      "ja": "デッキ",
+      "kind": "product"
+    },
+    {
+      "en": "sticker",
+      "ja": "ステッカー",
+      "kind": "product"
+    },
+    {
+      "en": "stamp",
+      "ja": "スタンプ",
+      "kind": "product"
+    },
+    {
+      "en": "charm",
+      "ja": "チャーム",
+      "kind": "product"
+    },
+    {
+      "en": "keychain",
+      "ja": "キーチェーン",
+      "kind": "product"
+    },
+    {
+      "en": "eraser",
+      "ja": "消しゴム",
+      "kind": "product"
+    },
+    {
+      "en": "ink",
+      "ja": "インク",
+      "kind": "product"
+    },
+    {
+      "en": "bonsai",
+      "ja": "盆栽",
+      "kind": "product"
+    },
+    {
+      "en": "scissors",
+      "ja": "はさみ",
+      "kind": "product"
+    },
+    {
+      "en": "shears",
+      "ja": "はさみ",
+      "kind": "product"
+    },
+    {
+      "en": "card size",
+      "ja": "カードサイズ",
+      "kind": "size"
+    },
+    {
+      "en": "passport size",
+      "ja": "パスポートサイズ",
+      "kind": "size"
+    },
+    {
+      "en": "regular size",
+      "ja": "レギュラーサイズ",
+      "kind": "size"
+    },
+    {
+      "en": "black",
+      "ja": "黒",
+      "kind": "color"
+    },
+    {
+      "en": "brown",
+      "ja": "茶",
+      "kind": "color"
+    },
+    {
+      "en": "camel",
+      "ja": "キャメル",
+      "kind": "color"
+    },
+    {
+      "en": "blue",
+      "ja": "ブルー",
+      "kind": "color"
+    },
+    {
+      "en": "olive",
+      "ja": "オリーブ",
+      "kind": "color"
+    },
+    {
+      "en": "white",
+      "ja": "白",
+      "kind": "color"
+    },
+    {
+      "en": "red",
+      "ja": "赤",
+      "kind": "color"
+    },
+    {
+      "en": "green",
+      "ja": "緑",
+      "kind": "color"
+    },
+    {
+      "en": "pink",
+      "ja": "ピンク",
+      "kind": "color"
+    },
+    {
+      "en": "purple",
+      "ja": "パープル",
+      "kind": "color"
+    },
+    {
+      "en": "yellow",
+      "ja": "黄",
+      "kind": "color"
+    },
+    {
+      "en": "gray",
+      "ja": "グレー",
+      "kind": "color"
+    },
+    {
+      "en": "grey",
+      "ja": "グレー",
+      "kind": "color"
+    },
+    {
+      "en": "beige",
+      "ja": "ベージュ",
+      "kind": "color"
+    },
+    {
+      "en": "navy",
+      "ja": "ネイビー",
+      "kind": "color"
+    },
+    {
+      "en": "coffee",
+      "ja": "コーヒー",
+      "kind": "color"
+    },
+    {
+      "en": "gold",
+      "ja": "ゴールド",
+      "kind": "color"
+    },
+    {
+      "en": "silver",
+      "ja": "シルバー",
+      "kind": "color"
+    },
+    {
+      "en": "limited edition",
+      "ja": "限定",
+      "kind": "limited"
+    },
+    {
+      "en": "limited",
+      "ja": "限定",
+      "kind": "limited"
+    },
+    {
+      "en": "20th anniversary",
+      "ja": "20周年",
+      "kind": "limited"
+    },
+    {
+      "en": "15th anniversary",
+      "ja": "15周年",
+      "kind": "limited"
+    },
+    {
+      "en": "anniversary",
+      "ja": "周年",
+      "kind": "limited"
+    },
+    {
+      "en": "special",
+      "ja": "特別",
+      "kind": "limited"
+    },
+    {
+      "en": "exclusive",
+      "ja": "限定",
+      "kind": "limited"
+    },
+    {
+      "en": "collaboration",
+      "ja": "コラボ",
+      "kind": "limited"
+    },
+    {
+      "en": "collab",
+      "ja": "コラボ",
+      "kind": "limited"
+    },
+    {
+      "en": "halloween",
+      "ja": "ハロウィン",
+      "kind": "limited"
+    },
+    {
+      "en": "christmas",
+      "ja": "クリスマス",
+      "kind": "limited"
+    },
+    {
+      "en": "japan limited",
+      "ja": "日本限定",
+      "kind": "limited"
+    },
+    {
+      "en": "station edition",
+      "ja": "ステーション限定",
+      "kind": "limited"
+    },
+    {
+      "en": "kyoto edition",
+      "ja": "京都限定",
+      "kind": "limited"
+    },
+    {
+      "en": "set",
+      "ja": "セット",
+      "kind": "limited"
+    },
+    {
+      "en": "felissimo",
+      "ja": "フェリシモ",
+      "kind": "brand"
+    },
+    {
+      "en": "jellyfish",
+      "ja": "クラゲ",
+      "kind": "product"
+    },
+    {
+      "en": "umbrella",
+      "ja": "傘",
+      "kind": "product"
+    },
+    {
+      "en": "plush",
+      "ja": "ぬいぐるみ",
+      "kind": "product"
+    },
+    {
+      "en": "stuffed toy",
+      "ja": "ぬいぐるみ",
+      "kind": "product"
+    },
+    {
+      "en": "doll",
+      "ja": "人形",
+      "kind": "product"
+    },
+    {
+      "en": "kimono",
+      "ja": "着物",
+      "kind": "product"
+    },
+    {
+      "en": "yukata",
+      "ja": "浴衣",
+      "kind": "product"
+    },
+    {
+      "en": "tenugui",
+      "ja": "手ぬぐい",
+      "kind": "product"
+    },
+    {
+      "en": "furoshiki",
+      "ja": "風呂敷",
+      "kind": "product"
+    },
+    {
+      "en": "chopsticks",
+      "ja": "箸",
+      "kind": "product"
+    },
+    {
+      "en": "sake",
+      "ja": "日本酒",
+      "kind": "product"
+    },
+    {
+      "en": "green tea",
+      "ja": "緑茶",
+      "kind": "product"
+    },
+    {
+      "en": "tea",
+      "ja": "お茶",
+      "kind": "product"
+    },
+    {
+      "en": "bag",
+      "ja": "バッグ",
+      "kind": "product"
+    },
+    {
+      "en": "tote bag",
+      "ja": "トートバッグ",
+      "kind": "product"
+    },
+    {
+      "en": "pouch",
+      "ja": "ポーチ",
+      "kind": "product"
+    },
+    {
+      "en": "wallet",
+      "ja": "財布",
+      "kind": "product"
+    },
+    {
+      "en": "watch",
+      "ja": "腕時計",
+      "kind": "product"
+    },
+    {
+      "en": "camera",
+      "ja": "カメラ",
+      "kind": "product"
+    },
+    {
+      "en": "lens",
+      "ja": "レンズ",
+      "kind": "product"
+    },
+    {
+      "en": "guitar",
+      "ja": "ギター",
+      "kind": "product"
+    },
+    {
+      "en": "pedal",
+      "ja": "ペダル",
+      "kind": "product"
+    },
+    {
+      "en": "headphones",
+      "ja": "ヘッドホン",
+      "kind": "product"
+    },
+    {
+      "en": "speaker",
+      "ja": "スピーカー",
+      "kind": "product"
+    },
+    {
+      "en": "record",
+      "ja": "レコード",
+      "kind": "product"
+    },
+    {
+      "en": "turntable",
+      "ja": "ターンテーブル",
+      "kind": "product"
+    },
+    {
+      "en": "bowl",
+      "ja": "ボウル",
+      "kind": "product"
+    },
+    {
+      "en": "plate",
+      "ja": "皿",
+      "kind": "product"
+    },
+    {
+      "en": "sushi",
+      "ja": "寿司",
+      "kind": "product"
+    },
+    {
+      "en": "kettle",
+      "ja": "やかん",
+      "kind": "product"
+    },
+    {
+      "en": "pot",
+      "ja": "鍋",
+      "kind": "product"
+    },
+    {
+      "en": "pan",
+      "ja": "フライパン",
+      "kind": "product"
+    },
+    {
+      "en": "towel",
+      "ja": "タオル",
+      "kind": "product"
+    },
+    {
+      "en": "handkerchief",
+      "ja": "ハンカチ",
+      "kind": "product"
+    },
+    {
+      "en": "scarf",
+      "ja": "スカーフ",
+      "kind": "product"
+    },
+    {
+      "en": "sneakers",
+      "ja": "スニーカー",
+      "kind": "product"
+    },
+    {
+      "en": "jacket",
+      "ja": "ジャケット",
+      "kind": "product"
+    },
+    {
+      "en": "hat",
+      "ja": "帽子",
+      "kind": "product"
+    },
+    {
+      "en": "cap",
+      "ja": "キャップ",
+      "kind": "product"
+    },
+    {
+      "en": "sunglasses",
+      "ja": "サングラス",
+      "kind": "product"
+    },
+    {
+      "en": "ring",
+      "ja": "指輪",
+      "kind": "product"
+    },
+    {
+      "en": "necklace",
+      "ja": "ネックレス",
+      "kind": "product"
+    },
+    {
+      "en": "earrings",
+      "ja": "イヤリング",
+      "kind": "product"
+    },
+    {
+      "en": "sleeping bag",
+      "ja": "寝袋",
+      "kind": "product"
+    },
+    {
+      "en": "stove",
+      "ja": "ストーブ",
+      "kind": "product"
+    },
+    {
+      "en": "burner",
+      "ja": "バーナー",
+      "kind": "product"
+    },
+    {
+      "en": "cooler",
+      "ja": "クーラー",
+      "kind": "product"
+    },
+    {
+      "en": "tarp",
+      "ja": "タープ",
+      "kind": "product"
+    },
+    {
+      "en": "hammock",
+      "ja": "ハンモック",
+      "kind": "product"
+    },
+    {
+      "en": "peg",
+      "ja": "ペグ",
+      "kind": "product"
+    },
+    {
+      "en": "pegs",
+      "ja": "ペグ",
+      "kind": "product"
+    },
+    {
+      "en": "titanium",
+      "ja": "チタン",
+      "kind": "product"
+    },
+    {
+      "en": "stainless",
+      "ja": "ステンレス",
+      "kind": "product"
+    },
+    {
+      "en": "aluminum",
+      "ja": "アルミ",
+      "kind": "product"
+    },
+    {
+      "en": "wood",
+      "ja": "木製",
+      "kind": "product"
+    },
+    {
+      "en": "wooden",
+      "ja": "木製",
+      "kind": "product"
+    },
+    {
+      "en": "orange",
+      "ja": "オレンジ",
+      "kind": "color"
+    },
+    {
+      "en": "clear",
+      "ja": "クリア",
+      "kind": "color"
+    },
+    {
+      "en": "transparent",
+      "ja": "透明",
+      "kind": "color"
+    },
+    {
+      "en": "mint",
+      "ja": "ミント",
+      "kind": "color"
+    },
+    {
+      "en": "light blue",
+      "ja": "水色",
+      "kind": "color"
+    },
+    {
+      "en": "sky blue",
+      "ja": "水色",
+      "kind": "color"
+    },
+    {
+      "en": "mini",
+      "ja": "ミニ",
+      "kind": "size"
+    },
+    {
+      "en": "large",
+      "ja": "大",
+      "kind": "size"
+    },
+    {
+      "en": "small",
+      "ja": "小",
+      "kind": "size"
+    },
+    {
+      "en": "medium",
+      "ja": "中",
+      "kind": "size"
+    },
+    {
+      "en": "vintage",
+      "ja": "ヴィンテージ",
+      "kind": "limited"
+    },
+    {
+      "en": "retro",
+      "ja": "レトロ",
+      "kind": "limited"
+    },
+    {
+      "en": "antique",
+      "ja": "アンティーク",
+      "kind": "limited"
+    },
+    {
+      "en": "studio ghibli",
+      "ja": "スタジオジブリ",
+      "kind": "brand"
+    },
+    {
+      "en": "ghibli",
+      "ja": "ジブリ",
+      "kind": "brand"
+    },
+    {
+      "en": "sailor moon",
+      "ja": "セーラームーン",
+      "kind": "brand"
+    },
+    {
+      "en": "dragon ball",
+      "ja": "ドラゴンボール",
+      "kind": "brand"
+    },
+    {
+      "en": "one piece",
+      "ja": "ワンピース",
+      "kind": "brand"
+    },
+    {
+      "en": "naruto",
+      "ja": "ナルト",
+      "kind": "brand"
+    },
+    {
+      "en": "evangelion",
+      "ja": "エヴァンゲリオン",
+      "kind": "brand"
+    },
+    {
+      "en": "gundam",
+      "ja": "ガンダム",
+      "kind": "brand"
+    },
+    {
+      "en": "bandai",
+      "ja": "バンダイ",
+      "kind": "brand"
+    },
+    {
+      "en": "tamiya",
+      "ja": "タミヤ",
+      "kind": "brand"
+    },
+    {
+      "en": "casio",
+      "ja": "カシオ",
+      "kind": "brand"
+    },
+    {
+      "en": "seiko",
+      "ja": "セイコー",
+      "kind": "brand"
+    },
+    {
+      "en": "yamaha",
+      "ja": "ヤマハ",
+      "kind": "brand"
+    },
+    {
+      "en": "roland",
+      "ja": "ローランド",
+      "kind": "brand"
+    },
+    {
+      "en": "shimano",
+      "ja": "シマノ",
+      "kind": "brand"
+    },
+    {
+      "en": "daiwa",
+      "ja": "ダイワ",
+      "kind": "brand"
+    },
+    {
+      "en": "pilot",
+      "ja": "パイロット",
+      "kind": "brand"
+    },
+    {
+      "en": "pentel",
+      "ja": "ぺんてる",
+      "kind": "brand"
+    },
+    {
+      "en": "zebra",
+      "ja": "ゼブラ",
+      "kind": "brand"
+    },
+    {
+      "en": "kokuyo",
+      "ja": "コクヨ",
+      "kind": "brand"
+    },
+    {
+      "en": "muji",
+      "ja": "無印良品",
+      "kind": "brand"
+    },
+    {
+      "en": "uniqlo",
+      "ja": "ユニクロ",
+      "kind": "brand"
+    },
+    {
+      "en": "onitsuka tiger",
+      "ja": "オニツカタイガー",
+      "kind": "brand"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { mkdtemp, rm } from 'node:fs/promises'; import { tmpdir } from 'node:os'; import path from 'node:path';
+import { FileCache } from '../lib/cache.mjs'; import { DailyLimit } from '../lib/limit.mjs'; import { isAllowedOrigin } from '../lib/cors.mjs';
+test('キャッシュは24時間以内だけ返す',async()=>{const dir=await mkdtemp(path.join(tmpdir(),'ecv-'));let now=1000;const c=new FileCache(dir,86400000,()=>now);await c.set('1',{x:1});assert.deepEqual(await c.get('1'),{x:1});now+=86400001;assert.equal(await c.get('1'),null);await rm(dir,{recursive:true})});
+test('日次上限で停止し翌日リセット',()=>{let d=new Date('2026-10-01T00:00:00Z');const l=new DailyLimit(2,()=>d);l.consume();l.consume();assert.throws(()=>l.consume(),/上限/);d=new Date('2026-10-02T00:00:00Z');assert.doesNotThrow(()=>l.consume());assert.equal(l.status().usedToday,1)});
+test('CORSは拡張とeBayだけ許可',()=>{assert.equal(isAllowedOrigin('https://www.ebay.com'),true);assert.equal(isAllowedOrigin('chrome-extension://abcdefghijklmnopabcdefghijklmnop'),true);assert.equal(isAllowedOrigin('https://evil.example'),false);assert.equal(isAllowedOrigin('https://www.ebay.com.evil.example'),false)});
+

@@ -1,0 +1,7 @@
+export function normalizeItem(raw, feeRate, duplicates, sellerGrowth, now = new Date()) {
+  const ship = raw.shippingOptions?.[0] || {}; const price = Number(raw.price?.value ?? 0); const shippingCost = Number(ship.shippingCost?.value ?? 0);
+  const created = raw.itemCreationDate || null; const days = created ? Math.max(1, Math.floor((now - new Date(created)) / 86400000)) : null;
+  const sold = Number(raw.estimatedSoldQuantity ?? 0); const categoryPath = String(raw.categoryPath || '');
+  return { legacyId: String(raw.legacyItemId || raw.itemId?.split('|')[1] || ''), title: raw.title || '', categoryId: String(raw.categoryId || raw.leafCategoryIds?.[0] || ''), categoryName: categoryPath.split('|').at(-1) || null, feeRate, price, shippingCost, total: Number((price + shippingCost).toFixed(2)), shippingService: ship.shippingServiceCode || null, minDelivery: ship.minEstimatedDeliveryDate || null, maxDelivery: ship.maxEstimatedDeliveryDate || null, itemCreationDate: created, daysSinceCreated: days, soldEstimate: sold, per30: days ? Number((sold / days * 30).toFixed(1)) : null, qtyAvailable: raw.estimatedAvailabilities?.[0]?.estimatedAvailableQuantity ?? null, condition: String(raw.condition || '').toUpperCase() === 'NEW' ? 'NEW' : 'OTHER', sellerName: raw.seller?.username || null, sellerFeedback: raw.seller?.feedbackScore ?? null, sellerPct: raw.seller?.feedbackPercentage ?? null, isJapanSeller: raw.itemLocation?.country === 'JP', sellerGrowth, duplicates, gtin: raw.gtin || raw.product?.gtins || null, mpn: raw.mpn || raw.product?.mpns?.[0] || null };
+}
+

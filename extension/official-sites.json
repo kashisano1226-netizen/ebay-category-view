@@ -1,0 +1,211 @@
+{
+  "_note": "公式・定価で買える店の一覧。entries に追記してください。brand の ja / en は、商品の題名や日本語ワードにその語が入っていれば、パネルにボタンが出ます（小文字・記号は無視）。urlTemplate に {q} があれば検索語を入れて開き、無ければそのページを開きます。resale は仕入れ先にできるかの目安: ng=転売禁止・お断りの明記あり / limit=点数制限あり / none=明記なし / unknown=未確認。checked は規約を読んだ日。",
+  "entries": [
+    {
+      "id": "travelers-factory",
+      "brand": {
+        "ja": [
+          "トラベラーズ"
+        ],
+        "en": [
+          "travelers",
+          "traveler s",
+          "traveler"
+        ]
+      },
+      "name": "トラベラーズファクトリー公式",
+      "urlTemplate": "https://www.tfa-onlineshop.com/",
+      "resale": "ng",
+      "note": "商品ページに「お一人様1〜2点限り・転売目的の繰り返し購入お断り」。仕入れ先にしない",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "snowpeak-ec",
+      "brand": {
+        "ja": [
+          "スノーピーク"
+        ],
+        "en": [
+          "snow peak",
+          "snowpeak"
+        ]
+      },
+      "name": "スノーピーク公式オンライン",
+      "urlTemplate": "https://ec.snowpeak.co.jp/",
+      "resale": "ng",
+      "note": "利用規約 第10条で、転売・再販売・営利目的の購入を禁止。地域限定はランドステーション店頭限定",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "felissimo",
+      "brand": {
+        "ja": [
+          "フェリシモ",
+          "YOU+MORE",
+          "ユーモア"
+        ],
+        "en": [
+          "felissimo",
+          "you more"
+        ]
+      },
+      "name": "フェリシモ公式",
+      "urlTemplate": "https://www.felissimo.co.jp/searchresult/?q={q}",
+      "resale": "none",
+      "note": "転売禁止・点数制限の明記なし。ただし商品情報の営利利用の禁止・画像の転載はご遠慮。検索語はブランド名を入れず商品語で",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "rikyuen",
+      "brand": {
+        "ja": [
+          "丸久小山園",
+          "五十鈴",
+          "抹茶"
+        ],
+        "en": [
+          "marukyu",
+          "koyamaen",
+          "isuzu",
+          "matcha"
+        ]
+      },
+      "name": "お茶の利久園（丸久小山園の抹茶・Yahoo）",
+      "urlTemplate": "https://store.shopping.yahoo.co.jp/rikyuen/",
+      "resale": "limit",
+      "note": "五十鈴100gは「お一人様2点限り」。賞味期限7か月・冷蔵保存。食品は賞味期限が写る写真が必須",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "marukyu-official",
+      "brand": {
+        "ja": [
+          "丸久小山園"
+        ],
+        "en": [
+          "marukyu",
+          "koyamaen"
+        ]
+      },
+      "name": "丸久小山園 公式",
+      "urlTemplate": "https://www.marukyu-koyamaen.co.jp/",
+      "resale": "unknown",
+      "note": "規約は未確認（自動アクセスでは403のため、ブラウザで確認）",
+      "checked": ""
+    },
+    {
+      "id": "premium-bandai",
+      "brand": {
+        "ja": [
+          "バンダイ",
+          "ガンプラ",
+          "ガシャポン"
+        ],
+        "en": [
+          "bandai",
+          "gunpla"
+        ]
+      },
+      "name": "プレミアムバンダイ",
+      "urlTemplate": "https://p-bandai.jp/",
+      "resale": "unconfirmed",
+      "note": "【原文未確認】報道では会員規約 第2条2項（2021-09改定）に営利・転売目的の登録拒否・取消。規約本文のURLは未特定。確定するまで仕入れ先にしない（取得日2026-10-30）",
+      "checked": ""
+    },
+    {
+      "id": "takaratomy-mall",
+      "brand": {
+        "ja": [
+          "タカラトミー",
+          "トミカ",
+          "プラレール",
+          "トーマス"
+        ],
+        "en": [
+          "takara tomy",
+          "tomica",
+          "plarail"
+        ]
+      },
+      "name": "タカラトミーモール",
+      "urlTemplate": "https://takaratomymall.jp/",
+      "resale": "unconfirmed",
+      "note": "【原文未確認】規約 https://takaratomymall.jp/shop/pages/terms.aspx はタイムアウトで読めず。第三者ブログは転売目的購入の禁止と引用。確定するまで仕入れ先にしない（2026-10-30）",
+      "checked": ""
+    },
+    {
+      "id": "pokemon-center-online",
+      "brand": {
+        "ja": [
+          "ポケモン",
+          "ポケモンセンター"
+        ],
+        "en": [
+          "pokemon"
+        ]
+      },
+      "name": "ポケモンセンターオンライン",
+      "urlTemplate": "https://www.pokemoncenter-online.com/",
+      "resale": "unconfirmed",
+      "note": "【原文未確認】規約 /terms.html は順番待ちで読めず（突破しない）。公式注意喚起の引用では転売目的ならキャンセル・利用制限。確定するまで仕入れ先にしない（2026-10-30）",
+      "checked": ""
+    },
+    {
+      "id": "my-nintendo-store",
+      "brand": {
+        "ja": [
+          "任天堂",
+          "ニンテンドー",
+          "スイッチ"
+        ],
+        "en": [
+          "nintendo",
+          "switch"
+        ]
+      },
+      "name": "マイニンテンドーストア",
+      "urlTemplate": "https://store-jp.nintendo.com/",
+      "resale": "unconfirmed",
+      "note": "【原文未確認】規約 /terms.html は順番待ちで読めず（突破しない）。抽選販売ガイドの報道では転売目的の購入禁止。確定するまで仕入れ先にしない（2026-10-30）",
+      "checked": ""
+    },
+    {
+      "id": "midori-store",
+      "brand": {
+        "ja": [
+          "ミドリ",
+          "デザインフィル",
+          "MIDORI"
+        ],
+        "en": [
+          "midori",
+          "designphil"
+        ]
+      },
+      "name": "ミドリ公式オンラインストア",
+      "urlTemplate": "https://www.midori-store.net/",
+      "resale": "unconfirmed",
+      "note": "【規約本体は未確認】ご利用案内 /hpgen/HPB/shop/shoppinguide.html には転売・数量上限の記載なし（2026-10-30取得）。独立した利用規約ページは見つからず",
+      "checked": ""
+    },
+    {
+      "id": "sanrio-online",
+      "brand": {
+        "ja": [
+          "サンリオ",
+          "ハローキティ",
+          "シナモロール"
+        ],
+        "en": [
+          "sanrio",
+          "hello kitty"
+        ]
+      },
+      "name": "サンリオ公式オンライン",
+      "urlTemplate": "https://www.sanrio.co.jp/",
+      "resale": "unconfirmed",
+      "note": "【原文未確認】オンラインショップ（shop.sanrio.co.jp）の利用規約本体に届かず。Sanrio＋会員規約には転売の記載なし（2026-10-30）",
+      "checked": ""
+    }
+  ]
+}

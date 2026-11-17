@@ -1,0 +1,27 @@
+.ecv-panel{font:13px/1.45 Arial,sans-serif;color:#222;background:#f8fbff;border:2px solid #3665a5;border-radius:8px;padding:12px;margin:14px 0;max-width:920px;box-sizing:border-box;box-shadow:0 2px 7px #0002}.ecv-title{font-size:17px;font-weight:700;color:#173f73;margin-bottom:7px}.ecv-dom-only{display:inline-block;font-size:10px;color:#37613e;background:#e0f3e4;border-radius:9px;padding:2px 7px;vertical-align:2px}.ecv-meta,.ecv-note{color:#59636f;margin:5px 0}.ecv-query-options{display:grid;gap:6px;margin:8px 0}.ecv-query-row{display:grid;grid-template-columns:170px minmax(280px,1fr);align-items:center;gap:8px}.ecv-query-choice{display:flex;align-items:center;gap:6px;font-weight:700;white-space:nowrap}.ecv-query{width:100%;box-sizing:border-box;padding:7px;border:1px solid #9ba9b8;border-radius:4px}.ecv-query-warning{color:#a04400;font-weight:700;margin:4px 0 6px 178px}.ecv-sites{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0}.ecv-site{display:inline-block;border:1px solid #3569a9;background:#fff;color:#174d8b!important;text-decoration:none!important;border-radius:5px;padding:6px 9px;font-weight:700;cursor:pointer}.ecv-site:hover{background:#e7f1ff}.ecv-site[aria-disabled="true"],.ecv-site-disabled{opacity:.5;pointer-events:none}.ecv-jp-prices{margin:10px 0}.ecv-jp-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.ecv-jp-search{border:0;border-radius:5px;background:#1769aa;color:#fff;padding:8px 13px;font-weight:700;cursor:pointer}.ecv-jp-search:hover{background:#0e5186}.ecv-jp-search:disabled{opacity:.6;cursor:wait}.ecv-jp-status{color:#8a4b08;font-weight:700}.ecv-jp-results{margin-top:8px;overflow-x:auto}.ecv-jp-table{width:100%;border-collapse:collapse;background:#fff;font-size:12px}.ecv-jp-table th,.ecv-jp-table td{border:1px solid #bdcad7;padding:5px 6px;text-align:left;vertical-align:top}.ecv-jp-table th{background:#dceaf8;white-space:nowrap}.ecv-jp-table td:nth-child(3),.ecv-jp-table td:nth-child(4),.ecv-jp-table td:nth-child(5){white-space:nowrap;text-align:right}.ecv-jp-empty{padding:8px;background:#fff7e6;color:#8a4b08;border-radius:4px}.ecv-jp-time,.ecv-jp-caution{font-size:10px;color:#666;margin-top:4px}.ecv-profit{display:flex;gap:8px;align-items:end;flex-wrap:wrap;padding:9px;background:#eef4fb;border-radius:6px}.ecv-profit label{display:flex;flex-direction:column;font-size:11px;font-weight:700}.ecv-profit input{width:105px;padding:5px}.ecv-purchase-auto{font-size:9px;color:#087523;margin-top:2px}.ecv-result{padding:7px 10px;border-radius:5px;font-weight:700;min-height:20px}.ecv-result-excellent{background:#d8f5df;color:#087523}.ecv-result-review{background:#fff0bd;color:#775300}.ecv-result-traffic{background:#dcecff;color:#154f8a}.ecv-result-loss{background:#ffd6d6;color:#a00000}.ecv-result-unknown{background:#eee;color:#555}.ecv-duplicates{margin-top:8px}.ecv-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.ecv-muted{color:#666}.ecv-jp{color:#087f23;font-weight:700}.ecv-overseas{color:#8a4b08}.ecv-new{color:#c00;font-weight:700}.ecv-other{color:#075bb5;font-weight:700}.ecv-dup{display:inline-block;border-radius:10px;padding:3px 8px;font-weight:700;margin-right:4px}.ecv-dup-yes{background:#ffd6d6;color:#a00000}.ecv-dup-none{background:#d9f7df;color:#087523}.ecv-dup-unknown{background:#eee;color:#666}.ecv-copy{font-size:11px;padding:2px 6px;cursor:pointer}.ecv-search{font-size:11px;padding:5px;margin-top:4px;max-width:none}.ecv-error{border-color:#999;background:#fff7e6;color:#8a4b08}@media(max-width:640px){.ecv-query-row{grid-template-columns:1fr}.ecv-query-warning{margin-left:0}.ecv-jp-table{min-width:700px}}
+
+/* 公式・定価で買える店（規約メモつき） */
+.ecv-official{margin:8px 0;padding:8px 10px;border:1px solid #cfd8e6;border-radius:6px;background:#fff}
+.ecv-official-title{font-weight:700;font-size:13px;margin-bottom:6px}
+.ecv-official-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:4px 0}
+.ecv-official-badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:700;color:#fff}
+.ecv-official-ng .ecv-official-badge{background:#c62828}
+.ecv-official-limit .ecv-official-badge{background:#e08a00}
+.ecv-official-none .ecv-official-badge{background:#2e7d32}
+.ecv-official-unconfirmed .ecv-official-badge{background:#e0b000;color:#3a2e00}
+.ecv-official-unknown .ecv-official-badge{background:#6b7785}
+.ecv-official-note{font-size:12px;color:#44505f}
+
+/* 配送方法・容積重量・燃油サーチャージ */
+.ecv-profit select{padding:5px;border:1px solid #9ba9b8;border-radius:4px;background:#fff}
+.ecv-carrier-label{flex-basis:290px}
+.ecv-carrier{max-width:290px}
+.ecv-food-note,.ecv-fedex-zone-note,.ecv-volumetric{font-size:10px;color:#59636f;font-weight:400}
+.ecv-fedex-zone-note{max-width:220px}
+.ecv-fuel-warning{flex-basis:100%;color:#b00020;font-weight:700}
+.ecv-fuel-warning a{color:#b00020!important;text-decoration:underline!important}
+.ecv-volumetric{min-width:210px}
+.ecv-result{flex-basis:100%;white-space:pre-line}
+
+/* hidden 属性が、display の指定に負けて、隠れない問題の対策（FedEx配送先・燃油の欄を、Economy選択時に隠す） */
+.ecv-panel [hidden]{display:none !important}

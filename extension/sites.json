@@ -1,0 +1,110 @@
+{
+  "_checkedAt": "2026-10-23",
+  "_checkMethod": "検索語を入れたURLへHTTPでアクセスし、検索ページへの到達を確認。Chromeでの画面目視は未確認。",
+  "sites": [
+    {
+      "id": "mercari",
+      "name": "メルカリ",
+      "urlTemplate": "https://jp.mercari.com/search?keyword={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200、検索結果を確認"
+    },
+    {
+      "id": "mercari-shops",
+      "name": "メルカリShops",
+      "urlTemplate": "https://jp.mercari.com/search?keyword={q}&item_types=beyond",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200、item_types=beyond付きURLへの到達を確認"
+    },
+    {
+      "id": "yahoo-auction",
+      "name": "ヤフオク",
+      "urlTemplate": "https://auctions.yahoo.co.jp/search/search?p={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "一般語 Nintendo SwitchでHTTP 200。JAN例は該当なしで404"
+    },
+    {
+      "id": "rakuten",
+      "name": "楽天市場",
+      "urlTemplate": "https://search.rakuten.co.jp/search/mall/{q}/",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200、検索結果を確認"
+    },
+    {
+      "id": "amazon-jp",
+      "name": "Amazon",
+      "urlTemplate": "https://www.amazon.co.jp/s?k={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200"
+    },
+    {
+      "id": "rakuma",
+      "name": "ラクマ",
+      "urlTemplate": "https://fril.jp/s?query={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200"
+    },
+    {
+      "id": "yahoo-shopping",
+      "name": "Yahoo!ショッピング",
+      "urlTemplate": "https://shopping.yahoo.co.jp/search?p={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200、検索結果URLへ遷移"
+    },
+    {
+      "id": "yahoo-flea",
+      "name": "Yahoo!フリマ",
+      "urlTemplate": "https://paypayfleamarket.yahoo.co.jp/search/{q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200"
+    },
+    {
+      "id": "off-mall",
+      "name": "オフモール",
+      "urlTemplate": "https://netmall.hardoff.co.jp/search/?q={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200"
+    },
+    {
+      "id": "digimart",
+      "name": "デジマート",
+      "urlTemplate": "https://www.digimart.net/search?keywordAnd={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200"
+    },
+    {
+      "id": "surugaya",
+      "name": "駿河屋",
+      "urlTemplate": "https://www.suruga-ya.jp/search?search_word={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "JAN 4902370542912でHTTP 200、検索結果URLへ遷移"
+    },
+    {
+      "id": "monotaro",
+      "name": "モノタロウ",
+      "urlTemplate": "https://www.monotaro.com/s/?q={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "一般語 ボルトでHTTP 200。JAN例は該当なしで404"
+    },
+    {
+      "id": "felissimo",
+      "name": "フェリシモ公式",
+      "urlTemplate": "https://www.felissimo.co.jp/searchresult/?q={q}",
+      "enabled": true,
+      "verified": true,
+      "verificationNote": "2026-10-23 ブラウザで「クラゲ 傘」の検索結果3件の表示を確認（/search/ は条件入力画面で結果が出ないため /searchresult/ を使う）。ブランド名は入れず商品語で探す"
+    }
+  ]
+}
