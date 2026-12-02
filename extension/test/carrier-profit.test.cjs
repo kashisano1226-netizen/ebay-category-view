@@ -10,6 +10,8 @@ const manifest = require('../manifest.json');
 
 const fedexMdPath = path.resolve(__dirname, '../../../../副業/ebay 2nd account/配送料金表/SpeedPAK_via_FedEx_JP.md');
 const dhlMdPath = path.resolve(__dirname, '../../../../副業/ebay 2nd account/配送料金表/SpeedPAK_via_DHL_JP.md');
+// 元の料金表MDは非公開フォルダにあるため、無い環境(公開版)では照合テストを飛ばす
+const mdSkip = !(fs.existsSync(fedexMdPath) && fs.existsSync(dhlMdPath)) && '元の料金表MDが無いため省略';
 
 function valuesAtLine(source, lineNumber) {
   return source.split(/\r?\n/)[lineNumber - 1].split('|').slice(1, -1)
@@ -29,7 +31,7 @@ function config({ fuel = 52, peak = 0 } = {}) {
   return copy;
 }
 
-test('FedEx E/F の先頭・途中・末尾が元MDのICP表と一致する', () => {
+test('FedEx E/F の先頭・途中・末尾が元MDのICP表と一致する', { skip: mdSkip }, () => {
   const md = fs.readFileSync(fedexMdPath, 'utf8');
   for (const [line, weight] of [[1221, 0.5], [1329, 30], [1426, 68]]) {
     const row = valuesAtLine(md, line);
@@ -38,7 +40,7 @@ test('FedEx E/F の先頭・途中・末尾が元MDのICP表と一致する', ()
   }
 });
 
-test('FedEx E/F の先頭・途中・末尾が元MDのIP表と一致する', () => {
+test('FedEx E/F の先頭・途中・末尾が元MDのIP表と一致する', { skip: mdSkip }, () => {
   const md = fs.readFileSync(fedexMdPath, 'utf8');
   for (const [line, weight] of [[1768, 0.5], [1874, 30], [1975, 68]]) {
     const row = valuesAtLine(md, line);
@@ -47,7 +49,7 @@ test('FedEx E/F の先頭・途中・末尾が元MDのIP表と一致する', () 
   }
 });
 
-test('FedEx E/F の先頭・末尾が元MDのPak表と一致する', () => {
+test('FedEx E/F の先頭・末尾が元MDのPak表と一致する', { skip: mdSkip }, () => {
   const md = fs.readFileSync(fedexMdPath, 'utf8');
   for (const [line, weight] of [[1758, 0.5], [1762, 2.5]]) {
     const row = valuesAtLine(md, line);
@@ -56,7 +58,7 @@ test('FedEx E/F の先頭・末尾が元MDのPak表と一致する', () => {
   }
 });
 
-test('DHL Zone 10 の先頭・途中・末尾が元MDの非書類表と一致する', () => {
+test('DHL Zone 10 の先頭・途中・末尾が元MDの非書類表と一致する', { skip: mdSkip }, () => {
   const md = fs.readFileSync(dhlMdPath, 'utf8');
   for (const [line, weight] of [[1145, 0.5], [1241, 30], [1332, 68]]) {
     const row = valuesAtLine(md, line);

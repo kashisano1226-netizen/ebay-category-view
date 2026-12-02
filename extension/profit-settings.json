@@ -17,8 +17,8 @@
       "source": "https://www.fedex.com/ja-jp/shipping/surcharges.html"
     },
     "dhl": {
-      "percent": 50,
-      "asOf": "2026-11-16",
+      "percent": 48,
+      "asOf": "2026-11-30",
       "source": "https://mydhl.express.dhl/jp/ja/ship/surcharges.html#/fuel_surcharge"
     }
   },

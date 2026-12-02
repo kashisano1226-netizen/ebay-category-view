@@ -1,5 +1,5 @@
-> **公開版について**: 運賃表 `extension/carrier-rates.json`(契約資料から作成)と、開発メモ・仕様書は含まれていません。
-> 利益計算の送料を使うには、自分の運賃表を `extension/carrier-rates.json` として用意してください。
+> **公開版について**: 開発メモ・仕様書は含まれていません。
+> 運賃表 `extension/carrier-rates.json` は、Orange Connex の料金ガイド(eBay SpeedPAK)から作ったものです。料金は改訂されるので、使う前に最新の料金ガイドで確認してください。
 > 在庫リストの照合は、環境変数 `FIRST_STOCK_FILE` / `SECOND_STOCK_FILE` に在庫リストのパスを指定したときだけ動きます。
 # eBay Category View v3（段階2）
 
